@@ -1,6 +1,6 @@
-# G.A.S UNIVERSE — Open-Source FTTH & ISP Automation Suite
+# AiRing Labs — Open-Source FTTH & ISP Automation Suite
 
-**G.A.S UNIVERSE** maintains vendor-neutral, production-hardened open-source software for **FTTH/GPON access networks**, **ISP observability pipelines**, and **OLT fleet operations**.
+**AiRing Labs** maintains vendor-neutral, production-hardened open-source software for **FTTH/GPON access networks**, **ISP observability pipelines**, and **OLT fleet operations**.
 
 ```mermaid
 flowchart LR
@@ -19,10 +19,10 @@ flowchart LR
 
 | Repository | Role | Stack | Status |
 |---|---|---|---|
-| **[airing-go](https://github.com/G-A-S-UNIVERSE/airing-go)** | **v2 Core Service**: High-throughput event ingestion, parallel LibreNMS + Akvorado enrichment, OLT fleet management, and generic webhook notifications | Go 1.23 (zero external deps) | [![CI](https://github.com/G-A-S-UNIVERSE/airing-go/actions/workflows/ci.yml/badge.svg)](https://github.com/G-A-S-UNIVERSE/airing-go/actions/workflows/ci.yml) |
-| **[airing](https://github.com/G-A-S-UNIVERSE/airing)** | **v1 Python API**: FastAPI multi-vendor OLT orchestration reference implementation with OpenAPI docs, Redis/Postgres support, and injection guard | Python 3.11+ · FastAPI | [![CI](https://github.com/G-A-S-UNIVERSE/airing/actions/workflows/ci.yml/badge.svg)](https://github.com/G-A-S-UNIVERSE/airing/actions/workflows/ci.yml) |
-| **[fiberdoctor](https://github.com/G-A-S-UNIVERSE/fiberdoctor)** | **OLT Diagnostics**: Bulk optical power capture, NUL-safe ZTE C320 & C-Data parsers, blast-radius triage, and GIS helpers | Go 1.23 (zero external deps) | [![CI](https://github.com/G-A-S-UNIVERSE/fiberdoctor/actions/workflows/ci.yml/badge.svg)](https://github.com/G-A-S-UNIVERSE/fiberdoctor/actions/workflows/ci.yml) |
-| **[fiber-route-kml](https://github.com/G-A-S-UNIVERSE/fiber-route-kml)** | **Outside-Plant Planning**: Non-destructive KML/KMZ route injection and 1310/1550 nm optical link budget calculator | Python 3.11+ | [![CI](https://github.com/G-A-S-UNIVERSE/fiber-route-kml/actions/workflows/ci.yml/badge.svg)](https://github.com/G-A-S-UNIVERSE/fiber-route-kml/actions/workflows/ci.yml) |
+| **[airing-go](https://github.com/airing-labs/airing-go)** | **v2 Core Service**: High-throughput event ingestion, parallel LibreNMS + Akvorado enrichment, OLT fleet management, and generic webhook notifications | Go 1.23 (zero external deps) | [![CI](https://github.com/airing-labs/airing-go/actions/workflows/ci.yml/badge.svg)](https://github.com/airing-labs/airing-go/actions/workflows/ci.yml) |
+| **[airing](https://github.com/airing-labs/airing)** | **v1 Python API**: FastAPI multi-vendor OLT orchestration reference implementation with OpenAPI docs, Redis/Postgres support, and injection guard | Python 3.11+ · FastAPI | [![CI](https://github.com/airing-labs/airing/actions/workflows/ci.yml/badge.svg)](https://github.com/airing-labs/airing/actions/workflows/ci.yml) |
+| **[fiberdoctor](https://github.com/airing-labs/fiberdoctor)** | **OLT Diagnostics**: Bulk optical power capture, NUL-safe ZTE C320 & C-Data parsers, blast-radius triage, and GIS helpers | Go 1.23 (zero external deps) | [![CI](https://github.com/airing-labs/fiberdoctor/actions/workflows/ci.yml/badge.svg)](https://github.com/airing-labs/fiberdoctor/actions/workflows/ci.yml) |
+| **[fiber-route-kml](https://github.com/airing-labs/fiber-route-kml)** | **Outside-Plant Planning**: Non-destructive KML/KMZ route injection and 1310/1550 nm optical link budget calculator | Python 3.11+ | [![CI](https://github.com/airing-labs/fiber-route-kml/actions/workflows/ci.yml/badge.svg)](https://github.com/airing-labs/fiber-route-kml/actions/workflows/ci.yml) |
 
 ---
 
