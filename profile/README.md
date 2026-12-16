@@ -1,4 +1,12 @@
-# AiRing Labs — Open-Source FTTH & ISP Automation Suite
+<p align="center">
+  <img src="https://raw.githubusercontent.com/airing-labs/.github/main/assets/logo.svg" alt="AiRing Labs Logo" width="112" height="112" />
+</p>
+
+<h1 align="center">AiRing Labs</h1>
+
+<p align="center">
+  <strong>Open-Source FTTH &amp; ISP Automation Suite</strong>
+</p>
 
 **AiRing Labs** maintains vendor-neutral, production-hardened open-source software for **FTTH/GPON access networks**, **ISP observability pipelines**, and **OLT fleet operations**.
 
