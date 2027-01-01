@@ -17,8 +17,8 @@ flowchart LR
     AKV["Akvorado Flows"] --> AGO
     FD["fiberdoctor (Go)<br/>ZTE C320 / C-Data Parsers"] --> AGO
     KML["fiber-route-kml (Python)<br/>1310/1550nm Route Planner"] --> FD
-    FD --> GNET["gnet-engine (Go + SvelteKit)<br/>ISP Billing · Provisioning · TR-069"]
-    KML --> GNET
+    FD --> VALRETA["Valreta (Go + SvelteKit)<br/>ISP Billing · Provisioning · TR-069"]
+    KML --> VALRETA
     AGO --> PY["airing (Python v1)<br/>FastAPI Reference API"]
     AGO --> WH["External NOC Webhook"]
 ```
@@ -33,7 +33,7 @@ flowchart LR
 | **[airing](https://github.com/airing-labs/airing)** | **v1 Python API**: FastAPI multi-vendor OLT orchestration reference implementation with OpenAPI docs, Redis/Postgres support, and injection guard | Python 3.11+ · FastAPI | [![CI](https://github.com/airing-labs/airing/actions/workflows/ci.yml/badge.svg)](https://github.com/airing-labs/airing/actions/workflows/ci.yml) |
 | **[fiberdoctor](https://github.com/airing-labs/fiberdoctor)** | **OLT Diagnostics**: Bulk optical power capture, NUL-safe ZTE C320 & C-Data parsers, blast-radius triage, and GIS helpers | Go 1.23 (zero external deps) | [![CI](https://github.com/airing-labs/fiberdoctor/actions/workflows/ci.yml/badge.svg)](https://github.com/airing-labs/fiberdoctor/actions/workflows/ci.yml) |
 | **[fiber-route-kml](https://github.com/airing-labs/fiber-route-kml)** | **Outside-Plant Planning**: Non-destructive KML/KMZ route injection and 1310/1550 nm optical link budget calculator | Python 3.11+ | [![CI](https://github.com/airing-labs/fiber-route-kml/actions/workflows/ci.yml/badge.svg)](https://github.com/airing-labs/fiber-route-kml/actions/workflows/ci.yml) |
-| **[gnet-engine](https://github.com/airing-labs/gnet-engine)** | **ISP Operations SaaS Core**: Single-binary multi-tenant billing ledger, MikroTik provisioning, GenieACS TR-069, and OLT diagnostics | Go 1.23 · SvelteKit · SQLite WAL | [![CI](https://github.com/airing-labs/gnet-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/airing-labs/gnet-engine/actions/workflows/ci.yml) |
+| **[Valreta](https://github.com/airing-labs/valreta)** | **ISP Operations SaaS Core**: Single-binary multi-tenant billing ledger, MikroTik provisioning, GenieACS TR-069, and OLT diagnostics | Go 1.23 · SvelteKit · SQLite WAL | [![CI](https://github.com/airing-labs/valreta/actions/workflows/ci.yml/badge.svg)](https://github.com/airing-labs/valreta/actions/workflows/ci.yml) |
 
 ---
 
